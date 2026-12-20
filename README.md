@@ -1,16 +1,14 @@
-## Hi there 👋
+#Hello, I'm Imene
+Student in Telecommunications .
 
-<!--
-**imene-moussa/imene-moussa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##👩‍💻 About Me
+- 🌐 Interested in Telecommunications and Embedded Systems
+- 📘 Learning Python
+- 🔧Beginner in  Arduino, ESP32 and FPGA (VHDL)
+- 🚀 Always learning and improving my skills
 
-Here are some ideas to get you started:
+##🛠 Technical Skills
+- Python / Arduino / ESP32 / VHDL (beginner)/ IoT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+✨ Always learning, always growing!
